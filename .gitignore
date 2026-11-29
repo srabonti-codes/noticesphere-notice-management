@@ -1,0 +1,53 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+
+# Node.js dependencies and package manager logs
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Frontend builds and bundler caches
+**/dist/
+**/dist-ssr/
+**/coverage/
+**/.vite/
+**/.cache/
+
+# Backend generated data and uploads
+Backend/uploads/*
+!Backend/uploads/.gitkeep
+Backend/generated/prisma/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.local
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
